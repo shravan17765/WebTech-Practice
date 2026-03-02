@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Navbar Design</title>
+
+<style>
+
+/* general */
+body{
+    font-family: Arial, sans-serif;
+    margin:40px;
+}
+
+/* common navbar */
+.navbar{
+    padding:12px 15px;
+    margin-bottom:20px;
+}
+
+/* brand */
+.brand{
+    font-weight:bold;
+    margin-right:20px;
+}
+
+/* links */
+.navbar a{
+    text-decoration:none;
+    margin-right:15px;
+    color:black;
+}
+
+/* search right */
+.search-box{
+    float:right;
+}
+
+.search-box input{
+    padding:4px;
+}
+
+.search-box button{
+    padding:4px 10px;
+}
+
+/* grey navbar */
+.grey{
+    background:#6c757d;
+}
+
+.grey a,
+.grey .brand{
+    color:white;
+}
+
+
+/* green navbar */
+.green{
+    background:#198754;
+}
+
+.green a,
+.green .brand{
+    color:white;
+}
+
+
+/* simple navbar */
+.simple{
+    background:rgb(68, 172, 210);
+}
+
+</style>
+</head>
+<body>
+
+
+<!-- GREY NAVBAR -->
+<div class="navbar grey">
+
+    <span class="brand">Brand</span>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+    </div>
+
+</div>
+
+
+
+<div class="navbar green">
+
+    <span class="brand">Brand</span>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+    </div>
+
+</div>
+
+
+
+<div class="navbar simple">
+
+    <span class="brand">Brand</span>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+    </div>
+
+</div>
+
+
+</body>
+</html>
